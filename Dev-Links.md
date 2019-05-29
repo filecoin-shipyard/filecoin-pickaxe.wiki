@@ -6,3 +6,4 @@
 * https://github.com/robey/node-xz
 * https://github.com/cscott/compressjs
 * https://github.com/sindresorhus/awesome-nodejs#compression
+* https://facebook.github.io/zstd/
